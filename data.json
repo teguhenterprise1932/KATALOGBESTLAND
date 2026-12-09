@@ -1,114 +1,27 @@
-// ============================================================
-// DATA NGALIYAN WA COMMUNITY — edit file ini untuk update isi website
-// ============================================================
-
-const SITE = {
-  nama: "Ngaliyan WA Community",
-  waAdmin: "6281234567890", // nomor admin (format 62, tanpa + atau 0 di depan)
-};
-
-// Kategori otomatis dibaca dari produk. Urutan tampil di filter:
-const KATEGORI = ["Kuliner", "Fashion", "Jasa", "Lainnya"];
-
-// ---------- BERITA & PENGUMUMAN ----------
-// Berita terbaru taruh paling atas.
-const BERITA = [
+{
+ "logo": "logo.jpg",
+ "wa": "081312962519",
+ "brand": { "nama": "Bestland Properti Semarang", "kode": "BP", "tag": "Katalog Properti", "peran": "Developer Properti" },
+ "houses": [
   {
-    judul: "Kerja Bakti Bersama Minggu Pagi",
-    tanggal: "2026-12-13",
-    label: "Pengumuman",
-    isi: "Warga RW 05 diajak kerja bakti membersihkan saluran air mulai pukul 06.30. Bawa alat kebersihan masing-masing.",
-  },
-  {
-    judul: "Bazar UMKM Warga Akhir Bulan",
-    tanggal: "2026-12-05",
-    label: "Kegiatan",
-    isi: "UMKM anggota komunitas bisa membuka lapak gratis. Daftar lewat admin sebelum tanggal 20.",
-  },
-  {
-    judul: "Jadwal Posyandu Desember",
-    tanggal: "2026-12-02",
-    label: "Info Wilayah",
-    isi: "Posyandu balita dan lansia dilaksanakan setiap Kamis pertama dan ketiga di balai warga.",
-  },
-];
-
-// ---------- PRODUK / JASA UMKM ----------
-// Salin satu blok { ... }, tempel di bawahnya, lalu ubah isinya.
-// - wa      : nomor WA penjual (format 62...)
-// - varian  : isi [] jika tidak ada pilihan varian
-// - gambar  : isi link foto (misal "img/nasi-ayam.jpg"), kosongkan "" untuk memakai emoji
-const PRODUK = [
-  {
-    id: 1,
-    nama: "Nasi Ayam Geprek",
-    umkm: "Dapur Bu Sari",
-    kategori: "Kuliner",
-    harga: 18000,
-    deskripsi: "Ayam krispi dengan sambal bawang, nasi hangat, dan lalapan segar.",
-    emoji: "🍗",
-    gambar: "",
-    wa: "6281111111111",
-    varian: ["Level 1", "Level 3", "Level 5"],
-  },
-  {
-    id: 2,
-    nama: "Bandeng Presto Duri Lunak",
-    umkm: "Bandeng Mbak Ratih",
-    kategori: "Kuliner",
-    harga: 45000,
-    deskripsi: "Bandeng presto khas Semarang, durinya empuk. Isi 1 ekor besar.",
-    emoji: "🐟",
-    gambar: "",
-    wa: "6282222222222",
-    varian: ["Original", "Pedas"],
-  },
-  {
-    id: 3,
-    nama: "Kaos Batik Semarang",
-    umkm: "Batik Ngaliyan Putra",
-    kategori: "Fashion",
-    harga: 85000,
-    deskripsi: "Kaos katun combed 30s dengan motif batik khas Semarang.",
-    emoji: "👕",
-    gambar: "",
-    wa: "6283333333333",
-    varian: ["S", "M", "L", "XL"],
-  },
-  {
-    id: 4,
-    nama: "Jasa Cuci Motor Panggilan",
-    umkm: "Bersih Kilat",
-    kategori: "Jasa",
-    harga: 25000,
-    deskripsi: "Cuci motor langsung ke rumah di area Ngaliyan, tanpa antre.",
-    emoji: "🛵",
-    gambar: "",
-    wa: "6284444444444",
-    varian: [],
-  },
-  {
-    id: 5,
-    nama: "Es Teh Jumbo",
-    umkm: "Dapur Bu Sari",
-    kategori: "Kuliner",
-    harga: 6000,
-    deskripsi: "Teh melati dingin ukuran 500 ml, bisa kurang manis.",
-    emoji: "🧋",
-    gambar: "",
-    wa: "6281111111111",
-    varian: ["Manis", "Kurang Manis"],
-  },
-  {
-    id: 6,
-    nama: "Servis AC & Kulkas",
-    umkm: "Dingin Jaya Teknik",
-    kategori: "Jasa",
-    harga: 75000,
-    deskripsi: "Cuci dan cek AC atau kulkas di rumah. Garansi servis 7 hari.",
-    emoji: "🔧",
-    gambar: "",
-    wa: "6285555555555",
-    varian: ["AC 0,5–1 PK", "AC 1,5–2 PK", "Kulkas"],
-  },
-];
+   "id": "ppa1",
+   "photos": ["ppa-1.jpg", "ppa-2.jpg", "ppa-3.jpg", "ppa-4.jpg", "ppa-5.jpg"],
+   "kat": "Rumah", "sts": "Tersedia", "proyek": "Puri Permata Ajyad", "lok": "Wates, Ngaliyan, Semarang",
+   "tipe": "Tipe 36 (mulai)", "harga": "510.000.000 (mulai)",
+   "lt": "120", "lb": "36", "ls": "1300", "air": "PDAM", "kt": "2", "km": "1", "cp": "2",
+   "ket": "SHM. Ada dapur. Harga mulai Rp510.000.000 untuk tipe mulai 36."
+  }
+ ],
+ "site": "https://teguhenterprise1932.github.io/KATALOGBESTLAND/",
+ "marketing": {
+  "teguh": { "nama": "Teguh", "wa": "081312962519" },
+  "pramono": { "nama": "Pramono", "wa": "088233438549" },
+  "ungky": { "nama": "Ungky", "wa": "085606026006" },
+  "andi": { "nama": "Ust. Andi Sutrisno", "wa": "087745686678" },
+  "alvian": { "nama": "Alvian", "wa": "081229528783" },
+  "syukri": { "nama": "H. A. Syukri", "wa": "085740206145" },
+  "lilis": { "nama": "Lilis Yuni", "wa": "083148419502" },
+  "hanan": { "nama": "Hanan", "wa": "0895350716111" },
+  "whike": { "nama": "Whike", "wa": "0816778211" }
+ }
+}
