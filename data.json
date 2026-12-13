@@ -1,8 +1,16 @@
 {
  "logo": "logo.jpg",
  "wa": "081312962519",
- "brand": { "nama": "Bestland Properti Semarang", "kode": "BP", "tag": "Katalog Properti", "peran": "Developer Properti" },
+ "brand": {"nama": "Bestland Properti Semarang", "kode": "BP", "tag": "Katalog Properti", "peran": "Developer Properti"},
  "houses": [
+  {
+   "id": "pvb1",
+   "photos": ["pvb1-1.jpg", "pvb1-2.jpg"],
+   "kat": "Rumah", "sts": "Tersedia", "proyek": "Panorama View Banjaran", "lok": "Banjaran, Ngaliyan, Semarang",
+   "tipe": "Tipe 60", "harga": "696.000.000",
+   "lt": "120", "lb": "60", "ls": "1300", "air": "Artesis", "kt": "3", "km": "2", "cp": "2",
+   "ket": "SHM."
+  },
   {
    "id": "ppa1",
    "photos": ["ppa-1.jpg", "ppa-2.jpg", "ppa-3.jpg", "ppa-4.jpg", "ppa-5.jpg"],
