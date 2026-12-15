@@ -2,6 +2,7 @@
  "logo": "logo.jpg",
  "wa": "081312962519",
  "brand": {"nama": "Bestland Properti Semarang", "kode": "BP", "tag": "Katalog Properti", "peran": "Developer Properti"},
+ "sim": {"dp": 10, "biaya": 8, "bunga": 4.75, "dsr": 45, "tenor": [15]},
  "houses": [
   {
    "id": "gpr1",
