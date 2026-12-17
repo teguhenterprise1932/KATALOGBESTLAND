@@ -1,128 +1,44 @@
 {
  "logo": "logo.jpg",
  "wa": "081312962519",
+ "brand": {"nama": "Bestland Properti Semarang", "kode": "BP", "tag": "Katalog Properti", "peran": "Developer Properti"},
+ "sim": {"dp": 10, "biaya": 8, "bunga": 4.75, "dsr": 45, "tenor": [10, 15, 20]},
  "houses": [
   {
    "id": "gpr1",
-   "photos": [
-    "gpr1-3.jpg",
-    "gpr1-2.jpg"
-   ],
-   "kat": "Rumah",
-   "sts": "Tersedia",
-   "proyek": "Griya Podorejo",
-   "lok": "Podorejo, Ngaliyan, Semarang",
-   "tipe": "Tipe 36",
-   "harga": "385.000.000",
-   "lt": "125",
-   "lb": "36",
-   "ls": "900",
-   "air": "Artesis",
-   "kt": "2",
-   "km": "1",
-   "cp": "1",
+   "photos": ["gpr1-3.jpg", "gpr1-4.jpg"],
+   "kat": "Rumah", "sts": "Tersedia", "proyek": "Griya Podorejo", "lok": "Podorejo, Ngaliyan, Semarang",
+   "tipe": "Tipe 36", "harga": "385.000.000",
+   "lt": "125", "lb": "36", "ls": "900", "air": "Artesis", "kt": "2", "km": "1", "cp": "1",
    "ket": "SHM. Listrik 900 VA. Foto pertama adalah gambar ilustrasi (render)."
   },
   {
    "id": "pvb1",
-   "photos": [
-    "pvb1-1.jpg",
-    "pvb1-2.jpg"
-   ],
-   "kat": "Rumah",
-   "sts": "Tersedia",
-   "proyek": "Panorama View Banjaran",
-   "lok": "Banjaran, Ngaliyan, Semarang",
-   "tipe": "Tipe 60",
-   "harga": "696.000.000",
-   "lt": "120",
-   "lb": "60",
-   "ls": "1300",
-   "air": "Artesis",
-   "kt": "3",
-   "km": "2",
-   "cp": "2",
+   "photos": ["pvb1-1.jpg", "pvb1-2.jpg"],
+   "kat": "Rumah", "sts": "Tersedia", "proyek": "Panorama View Banjaran", "lok": "Banjaran, Ngaliyan, Semarang",
+   "tipe": "Tipe 60", "harga": "696.000.000",
+   "lt": "120", "lb": "60", "ls": "1300", "air": "Artesis", "kt": "3", "km": "2", "cp": "2",
    "ket": "SHM."
   },
   {
    "id": "ppa1",
-   "photos": [
-    "ppa-1.jpg",
-    "ppa-2.jpg",
-    "ppa-3.jpg",
-    "ppa-4.jpg",
-    "ppa-5.jpg"
-   ],
-   "kat": "Rumah",
-   "sts": "Tersedia",
-   "proyek": "Puri Permata Ajyad",
-   "lok": "Wates, Ngaliyan, Semarang",
-   "tipe": "Tipe 36 (mulai)",
-   "harga": "510.000.000 (mulai)",
-   "lt": "120",
-   "lb": "36",
-   "ls": "1300",
-   "air": "PDAM",
-   "kt": "2",
-   "km": "1",
-   "cp": "2",
+   "photos": ["ppa-1.jpg", "ppa-2.jpg", "ppa-3.jpg", "ppa-4.jpg", "ppa-5.jpg"],
+   "kat": "Rumah", "sts": "Tersedia", "proyek": "Puri Permata Ajyad", "lok": "Wates, Ngaliyan, Semarang",
+   "tipe": "Tipe 36 (mulai)", "harga": "510.000.000 (mulai)",
+   "lt": "120", "lb": "36", "ls": "1300", "air": "PDAM", "kt": "2", "km": "1", "cp": "2",
    "ket": "SHM. Ada dapur. Harga mulai Rp510.000.000 untuk tipe mulai 36."
   }
  ],
  "site": "https://teguhenterprise1932.github.io/KATALOGBESTLAND/",
  "marketing": {
-  "teguh": {
-   "nama": "Teguh",
-   "wa": "081312962519"
-  },
-  "pramono": {
-   "nama": "Pramono",
-   "wa": "088233438549"
-  },
-  "ungky": {
-   "nama": "Ungky",
-   "wa": "085606026006"
-  },
-  "andi": {
-   "nama": "Ust. Andi Sutrisno",
-   "wa": "087745686678"
-  },
-  "alvian": {
-   "nama": "Alvian",
-   "wa": "081229528783"
-  },
-  "syukri": {
-   "nama": "H. A. Syukri",
-   "wa": "085740206145"
-  },
-  "lilis": {
-   "nama": "Lilis Yuni",
-   "wa": "083148419502"
-  },
-  "hanan": {
-   "nama": "Hanan",
-   "wa": "0895350716111"
-  },
-  "whike": {
-   "nama": "Whike",
-   "wa": "0816778211"
-  }
- },
- "brand": {
-  "nama": "Bestland Properti Semarang",
-  "kode": "BP",
-  "tag": "Katalog Properti",
-  "peran": "Developer Properti"
- },
- "sim": {
-  "dp": 10,
-  "biaya": 8,
-  "bunga": 4.75,
-  "dsr": 45,
-  "tenor": [
-   10,
-   15,
-   20
-  ]
+  "teguh": { "nama": "Teguh", "wa": "081312962519" },
+  "pramono": { "nama": "Pramono", "wa": "088233438549" },
+  "ungky": { "nama": "Ungky", "wa": "085606026006" },
+  "andi": { "nama": "Ust. Andi Sutrisno", "wa": "087745686678" },
+  "alvian": { "nama": "Alvian", "wa": "081229528783" },
+  "syukri": { "nama": "H. A. Syukri", "wa": "085740206145" },
+  "lilis": { "nama": "Lilis Yuni", "wa": "083148419502" },
+  "hanan": { "nama": "Hanan", "wa": "0895350716111" },
+  "whike": { "nama": "Whike", "wa": "0816778211" }
  }
 }
